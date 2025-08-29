@@ -1,0 +1,23 @@
+body {
+    background: #121212;
+    font-family: 'Poppins', sans-serif;
+}
+
+.card {
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform .2s ease-in-out;
+}
+
+.card:hover {
+    transform: scale(1.02);
+}
+
+.btn-primary {
+    border-radius: 20px;
+    padding: 8px 20px;
+}
+
+input, textarea {
+    border-radius: 10px !important;
+}
